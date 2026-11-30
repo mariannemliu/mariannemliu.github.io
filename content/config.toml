@@ -1,13 +1,13 @@
 [site]
 title = "Marianne Menglin Liu"
-description = "Principal Applied Scientist on the Generative AI Science team at Oracle AI (OCI), focused on NL2SQL, agentic reasoning, and data-centric AI."
+description = "Senior Research Scientist at Snowflake AI Research, focused on NL2SQL, agentic reasoning, and data-centric AI."
 favicon = "/favicon.svg"
-last_updated = "July 11, 2026"
+last_updated = "November 30, 2026"
 
 [author]
 name = "Marianne Menglin Liu (刘梦林)"
-title = "Principal Applied Scientist"
-institution = "Oracle AI (OCI), Generative AI Science Team"
+title = "Senior Research Scientist"
+institution = "Snowflake AI Research"
 avatar = "/bio.jpg"
 
 [social]

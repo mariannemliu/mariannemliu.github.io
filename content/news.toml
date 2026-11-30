@@ -1,5 +1,9 @@
 [[news]]
 date = "Nov 2026"
+content = "I've joined **Snowflake AI Research** as a **Senior Research Scientist**! I'm excited for this next chapter."
+
+[[news]]
+date = "Nov 2026"
 content = "*RAG Makes Guardrails Unsafe? Investigating Robustness of Guardrails under RAG-style Contexts* has been accepted to EACL 2027 Findings."
 [[news.links]]
 label = "RAG Makes Guardrails Unsafe? (arXiv)"
