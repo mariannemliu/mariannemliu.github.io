@@ -1,4 +1,11 @@
 [[news]]
+date = "Nov 2026"
+content = "*RAG Makes Guardrails Unsafe? Investigating Robustness of Guardrails under RAG-style Contexts* has been accepted to EACL 2027 Findings."
+[[news.links]]
+label = "RAG Makes Guardrails Unsafe? (arXiv)"
+href = "https://arxiv.org/abs/2510.05310"
+
+[[news]]
 date = "Aug 2026"
 content = "*PLSQLBench: Benchmarking LLM Systems for Executable Procedural Database Programming* has been accepted to the EMNLP 2026 Industry Track."
 [[news.links]]
